@@ -53,9 +53,9 @@ public class DashboardView extends VerticalLayout {
 
         Div welcomeCard = new Div();
         welcomeCard.addClassName("welcome-card");
-        welcomeCard.add(new H2("You’re all set"));
+        welcomeCard.add(new H2("You're all set"));
         welcomeCard.add(new Paragraph(
-                "This dashboard is a clean starting point. Add your app’s own routes, data, and workflows here."));
+                "This dashboard is a clean starting point. Add your app's own routes, data, and workflows here."));
 
         VerticalLayout content = new VerticalLayout(greeting, introduction, metrics, welcomeCard);
         content.addClassName("dashboard-content");
