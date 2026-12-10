@@ -1,0 +1,7 @@
+target/
+.idea/
+.vscode/
+*.iml
+node_modules/
+frontend/generated/
+.DS_Store
